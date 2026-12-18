@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GSAP Playground</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+        <h1>GSAP Playground</h1>
+        <p>Experiment with GSAP animations</p>
+
+        <div class="boxes">
+            <div class="box box-1">BOX 1</div>
+            <div class="box box-2">BOX 2</div>
+            <div class="box box-3">BOX 3</div>
+            <div class="box box-4">BOX 4</div>
+            <div class="box box-5">BOX 5</div>
+        </div>
+
+        <div class="controls">
+            <button id="play">Play</button>
+            <button id="pause">Pause</button>
+            <button id="resume">Resume</button>
+            <button id="reverse">Reverse</button>
+            <button id="restart">Restart</button>
+            <button id="faster">Faster</button>
+            <button id="slower">Slower</button>
+            <button id="kill">Kill</button>
+        </div>
+
+        <div class="controls">
+            <button id="stagger">Stagger</button>
+            <button id="from">From</button>
+            <button id="reset">Reset</button>
+        </div>
+
+        <div class="svg-container">
+            <h2>SVG Animation</h2>
+            <svg width="150" height="150" viewBox="0 0 150 150">
+                <rect class="svg-box" x="25" y="25" width="100" height="100" rx="0" fill="#16a34a" />
+            </svg>
+        </div>
+    </main>
+
+    <!-- GSAP Core -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
